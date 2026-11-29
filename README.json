@@ -1053,7 +1053,7 @@
             "open_issues": 0,
             "owner": "GPTomics",
             "repo": "bioSkills",
-            "stars": 1249,
+            "stars": 1250,
             "topics": []
           },
           "first_seen": "2026-08-28T22:52:17.100Z"
@@ -1104,7 +1104,7 @@
             "open_issues": 7,
             "owner": "jaechang-hits",
             "repo": "SciAgent-Skills",
-            "stars": 398,
+            "stars": 400,
             "topics": [
               "ai-agent",
               "bioinformatics",
@@ -1143,10 +1143,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-23T09:18:27Z",
-            "open_issues": 102,
+            "open_issues": 103,
             "owner": "K-Dense-AI",
             "repo": "scientific-agent-skills",
-            "stars": 58808,
+            "stars": 58936,
             "topics": [
               "agent-skills",
               "ai-scientist",
@@ -1181,8 +1181,8 @@
             "id": 1166871123,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T12:19:28Z",
-            "open_issues": 94,
+            "last_commit": "2026-11-29T11:25:26Z",
+            "open_issues": 89,
             "owner": "ClawBio",
             "repo": "ClawBio",
             "stars": 1193,
@@ -1333,7 +1333,7 @@
             "id": 1147617618,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:02:59Z",
+            "last_commit": "2026-11-29T01:48:55Z",
             "open_issues": 0,
             "owner": "fmschulz",
             "repo": "omics-skills",
@@ -1421,8 +1421,8 @@
             "id": 1029282950,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-28T02:46:31Z",
-            "open_issues": 29,
+            "last_commit": "2026-11-29T18:44:03Z",
+            "open_issues": 32,
             "owner": "aristoteleo",
             "repo": "PantheonOS",
             "stars": 499,
@@ -1603,7 +1603,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:43:47.936Z",
+    "last_updated": "2026-11-29T21:08:01.232Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design.",
@@ -1611,8 +1611,8 @@
       "id": 1249322984,
       "language": "Python",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-28T10:51:09Z",
-      "open_issues": 6,
+      "last_commit": "2026-11-28T22:32:53Z",
+      "open_issues": 4,
       "owner": "BioTender-max",
       "repo": "awesome-bio-agent-skills",
       "stars": 230,
@@ -1639,7 +1639,7 @@
         "transcriptomics"
       ]
     },
-    "original_repository_sha": "8cbdd18837aa6296c4e77616a03b323bd69b57b1",
+    "original_repository_sha": "294e680e167ad2081863014c19d9b0b0f26a9e1c",
     "enhanced_repository": "enhansome/enhansome-bio-agent-skills",
     "enhanced_repository_description": null,
     "title": "Awesome Bio Agent Skills with stars"
